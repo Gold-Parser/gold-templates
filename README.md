@@ -1,6 +1,6 @@
 # GOLD Parser Templates
 
-A curated collection of `.pgt` (Program Template) skeleton files for the **GOLD Parsing System**. These templates generate ready-to-use boilerplate code—including symbol enumerations, production rule constants, and reduction structures—directly from the **GOLD Parser Builder**.
+A curated collection of `.pgt` (Program Template) skeleton files for the **GOLD Parsing System**. These templates generate ready-to-use boilerplate code-including symbol enumerations, production rule constants, and reduction structures—directly from the **GOLD Parser Builder**.
 
 ## Overview
 

@@ -8,34 +8,6 @@ In the GOLD Parsing System workflow, the **Builder** compiles your grammar (`.gr
 
 This repository centralizes updated, clean, and community-maintained templates across multiple languages and GOLD engines.
 
-## Repository Structure
-
-```text
-gold-parser-templates/
-├── csharp/             # Templates for .NET / C# engines (GOLD Engine, Calitha)
-├── cpp/                # C++ header and source skeleton templates
-├── delphi/             # Object Pascal / Delphi templates
-├── java/               # Java engine templates
-├── javascript/         # JavaScript / TypeScript parser templates
-├── python/             # Python parser templates
-├── rust/               # Rust AST and reduction templates
-├── CONTRIBUTING.md     # Guidelines for submitting new templates
-└── LICENSE             # Repository license
-```
-
-## Available Templates
-
-| Language | Target Engine / Library | File Name | Description |
-| :--- | :--- | :--- | :--- |
-| **C#** | GOLD Engine .NET | `CSharp-GoldEngine.pgt` | Generates strong-typed symbol/rule enums and a switch-case parser skeleton. |
-| **C#** | Calitha Engine | `CSharp-Calitha.pgt` | Creates event-driven token and rule reduction handlers. |
-| **C++** | GOLD C++ Engine | `CPP-Standard.pgt` | Generates header and source boilerplate with enum mappings. |
-| **Delphi** | GOLD Delphi Engine | `Delphi-Engine.pgt` | Produces Object Pascal unit skeletons with symbol and rule constants. |
-| **Java** | GOLD Java Engine | `Java-Engine.pgt` | Generates a Java class template with production constants and parser loop. |
-| **Python** | PyGOLD | `Python-PyGOLD.pgt` | Creates a Pythonic dictionary/enum mapping and AST builder stub. |
-| **Rust** | gold-parser-rs | `Rust-AST.pgt` | Builds strongly-typed Rust enums and match arms for reductions. |
-| **TypeScript** | JS/TS GOLD Engine | `TypeScript-AST.pgt` | Outputs typed enums and reduction switch blocks for modern TS projects. |
-
 ## Installation & Usage
 
 1. **Clone the repository** (or download the specific `.pgt` file you need):
